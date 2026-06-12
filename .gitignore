@@ -1,0 +1,84 @@
+# =========================
+# Java / Maven
+# =========================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Maven
+.mvn/timing.properties
+
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Eclipse
+# =========================
+.project
+.classpath
+.settings/
+bin/
+
+# =========================
+# STS (Spring Tool Suite)
+# =========================
+.apt_generated/
+.factorypath
+.springBeans
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+
+# =========================
+# Temporary Files
+# =========================
+*.tmp
+*.swp
+*.swo
+
+# =========================
+# Generated Reports
+# =========================
+surefire-reports/
+failsafe-reports/
+
+# =========================
+# Database Files
+# =========================
+*.db
+*.sqlite
+
+# =========================
+# Mac/Linux
+# =========================
+.directory
+
+# =========================
+# Java Compiled Files
+# =========================
+*.class
